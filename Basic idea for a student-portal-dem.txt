@@ -1,0 +1,2 @@
+Basic idea for a student-portal-demo is we can store the all students data in that portal.
+that is student name, rollno, phone no and their grades
